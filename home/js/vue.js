@@ -1,10 +1,9 @@
-
 const app = Vue.createApp({
-data() {
-return {
-    message: "Hello World!"
-}
-}
+    data() {
+        return {
+            message: "CSS and JavaScript in their own folder/files."
+        }
+    }
 })
 
 app.mount('#app')
