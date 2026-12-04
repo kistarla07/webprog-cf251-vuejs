@@ -6,12 +6,28 @@
 </head>
 <body>
 
-<h1>Vue Example</h1>
-
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
 <div id="app">
-  {{ message }}
+
+  <h1>Vue Example</h1>
+
+  <p v-pre>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+
+  <div class="box">
+    {{ message }}
+  </div>
+
+  <h1>Example 'v-for' to create images and text</h1>
+  <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+
+  <div class="box">
+    <div>
+      <figure v-for="x in manyFoods">
+        <img v-bind:src="x.url">
+        <figcaption>{{ x.name }}</figcaption>
+      </figure>
+    </div>
+  </div>
+
 </div>
 
 <h1>Personal Profile Web Page</h1>
@@ -79,15 +95,6 @@
 
 <h1>Example 'v-for' to create images and text</h1>
 <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
-
-<div id="app">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
-  </div>
-</div>
 
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>

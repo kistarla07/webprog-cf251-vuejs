@@ -1,8 +1,26 @@
 #app {
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+.box {
     display: inline-block;
     padding: 10px;
     font-size: x-large;
     background-color: lightgreen;
+}
+
+.box figure {
+  flex: 0 0 auto;
+}
+
+.box img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
 }
 
 body {
