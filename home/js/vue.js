@@ -3,7 +3,7 @@ const app = Vue.createApp({
         return {
             message: "CSS and JavaScript in their own folder/files.",
             manyFoods: [
-                {name: 'Burrito', url: 'img_burrito.svg'},
+                {name: 'Thinker', url: 'https://i.pinimg.com/1200x/28/34/c5/2834c52896d6855fa053277f89da0cb8.jpg'},
                 {name: 'Salad', url: 'img_salad.svg'},
                 {name: 'Cake', url: 'img_cake.svg'},
                 {name: 'Soup', url: 'img_soup.svg'},
