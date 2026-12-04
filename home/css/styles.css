@@ -13,10 +13,7 @@
 
 figure {
   display: inline-block;
-  box-sizing: border-box;
   padding: 10px;
-  font-size: x-large;
-  width: 80px;
   margin: 10px;
   background-color: #462a1c;
   border-radius: 5px;
@@ -29,12 +26,11 @@ figcaption {
 
 figure img {
   display: block;
-  width: 100%;
+  width: 150px;
   height: 150px;
   object-fit: cover;
   border: none;
   border-radius: 0;
-
 }
 
 body {
