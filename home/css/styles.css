@@ -32,14 +32,6 @@ figure img {
   border-radius: 0;
 }
 
-.box img {
-  width: 120px;
-  height: 120px;
-  object-fit: contain;
-  border: none;
-  border-radius: 0;
-}
-
 body {
     background-color: rgb(211, 180, 132)
 }
